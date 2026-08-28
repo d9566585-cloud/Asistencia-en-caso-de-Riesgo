@@ -1,0 +1,7 @@
+{
+  "name": "Control de Asistencia y Gestión de Riesgos - Unilasallista",
+  "description": "Sistema web interactivo y georreferenciado para el control de asistencia en tiempo real y gestión de emergencias en el campus universitario Unilasallista.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
